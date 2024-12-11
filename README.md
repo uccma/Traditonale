@@ -1,4 +1,4 @@
-# A Search View with Result list powered by Realm
+# Traditonale
 
 A simple and powerful `EditText` and `RecyclerView` UI component.
 It's build on top of `RealmRecyclerView` and `RealmBasedRecyclerViewAdapter`.
@@ -16,13 +16,13 @@ It's easily customizable via layout attributes and adapter parameters.
 
 ```
 	dependencies {
-	        compile 'com.github.thorbenprimke:realm-searchview:0.9.1'
+	        compile 'com.github.thorbenprimke:Traditonale:0.9.1'
 	}
 ```
 
 ##Demo
 
-![Screenshot](https://raw.githubusercontent.com/thorbenprimke/realm-searchview/master/extra/screencast-demo-app.gif)
+![Screenshot](https://raw.githubusercontent.com/thorbenprimke/Traditonale/master/extra/screencast-demo-app.gif)
 
 ## How To Get Started:
 
